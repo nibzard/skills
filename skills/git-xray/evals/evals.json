@@ -15,7 +15,7 @@
     },
     {
       "id": 2,
-      "prompt": "I keep getting paged for this service and I don't know where to start. What are the riskiest files in this repo? Where do bugs keep showing up?",
+      "prompt": "I just inherited this service from another team and keep getting paged for it. I haven't read the code yet. What are the riskiest files in this repo, and where do bugs keep showing up?",
       "expected_output": "A report that cross-references churn and bug data to identify the highest-risk files, checks revert/hotfix frequency, and gives a prioritized list of files to investigate.",
       "files": []
     }

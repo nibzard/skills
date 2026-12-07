@@ -1,6 +1,6 @@
 ---
 name: git-xray
-description: "Run diagnostic git commands to assess a codebase's health before reading any code. Use this skill whenever the user asks you to understand a new codebase, audit a repo, assess technical debt, find risky code, check project health, figure out where to start reading, identify bus factor risks, or explore an unfamiliar repository. Also use it when the user asks 'what's going on in this repo', 'where are the problem areas', 'give me a health check', or 'what should I look at first'. If the user wants to understand a codebase at a strategic level before diving into code, this is the skill to use."
+description: Map Git history for onboarding to an unfamiliar, externally authored repository or conducting due diligence. Do not use for routine coding or audits in familiar projects.
 ---
 
 # Git X-Ray
@@ -10,6 +10,12 @@ Before reading a single line of code, run five diagnostic git commands to build 
 This approach is based on the insight that commit history is a behavioral record of a codebase — it tells you what actually happened, not what the architecture docs claim happened.
 
 **Inspired by:** [Five git commands that tell you where a codebase hurts before you open a single file](https://piechowski.io/post/git-commands-before-reading-code/) by Ally Piechowski.
+
+## Scope
+
+Use this workflow for first-contact exploration of a newly cloned, inherited, acquired, or otherwise externally authored repository. The user should be unfamiliar with the codebase and seeking a strategic map before diving into its implementation.
+
+Do not apply it automatically to a repository the user already works in or created. Ordinary coding tasks, code review, debugging, maintenance, and general audit or health-check requests do not become Git X-Ray tasks merely because Git history is available. If the user explicitly invokes `$git-xray`, follow the workflow regardless of how the repository was obtained.
 
 ## The Diagnostic Sequence
 
