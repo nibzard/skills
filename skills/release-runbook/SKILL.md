@@ -1,6 +1,6 @@
 ---
 name: release-runbook
-description: "Universal release workflow: detect project type, init versioning if needed, run tests, bump version, tag, push, and create GitHub release. Works with Python, Go, Node.js, Rust, Java, .NET, Ruby, PHP, and multi-language projects."
+description: 'Prepare or publish a software release. Follow only the requested scope: a version edit, a local tag, release preparation, or publication. A version bump does not authorize pushing or publishing.'
 ---
 
 # Release Runbook
@@ -10,6 +10,10 @@ Use that path for bundled helpers; keep the target project as the working direct
 
 
 A universal release workflow that adapts to any project type. Supports single-language projects (Python, Go, Node.js, Rust, Java, .NET, Ruby, PHP) and multi-language polyglot projects.
+
+## Scope
+
+Do only the part of the release that the user asks for: a version edit, a local tag, release preparation, or publication. Push, create a GitHub release, or publish to a registry only when the user asks for that step. If the request is unclear, stop after the local steps and tell the user which remote steps are next.
 
 ## Quick Start
 
