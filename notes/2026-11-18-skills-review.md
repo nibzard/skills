@@ -51,9 +51,9 @@ Correct these statements in `CLAUDE.md`, contribution instructions, and the thre
 
 ### 4. Medium: evaluate selection and results separately
 
-Only `git-xray` has an `evals/evals.json`. It contains three positive prompts with expected report descriptions. It has no bundled repository fixtures or executable assertions. Steel has a live smoke test, so the blanket claim that there are no automated tests is also inaccurate. No tracked continuous integration configuration was found.
+Only `git-xray` has an `evals/evals.json`. It contains three positive prompts with expected report descriptions. It has no bundled repository fixtures or executable assertions. No tracked continuous integration configuration was found.
 
-Pilot evaluation with `yt-transcript`, `release-runbook`, and `steel-org-recon`:
+Pilot evaluation with `yt-transcript` and `release-runbook`:
 
 1. Choose two or three realistic tasks per skill, including a boundary case.
 2. Add nearby requests that must not select the skill.
@@ -74,7 +74,6 @@ All inspected entry points are below 500 lines. That does not mean they contain 
 - `git-xray`: distinguish observations from hypotheses. Commit counts do not establish project health, and churn does not prove unresolved defects. Preserve the commands but remove categorical diagnoses and claims that five commands must precede all code reading. Add `HEAD` to `git shortlog` for predictable noninteractive execution.
 - `antinote`: narrow the description so a generic note request does not select a specific application without established user context. Its body already asks which application is intended when uncertain.
 - `tmux`: clarify the helper's plugin-root path. Its entry point is nested, while `tmuxctl.sh` is at the plugin root. Also align the directory name `tmux` with the portable skill name `cli-tmux`, or document this as a runtime-specific alias.
-- `steel-org-recon`: preserve its evidence collection, bounded sampling, and outcome analysis. Replace project-relative installation paths with paths resolved from the installed skill. Declare access and tool prerequisites under compatibility information.
 
 The three guides plus `CONTRIBUTING.md` contain 3,311 lines. Consolidate them into a short contribution procedure, a layout reference, and evaluation instructions. Remove duplicated upstream tutorials. This reduces maintenance; those guides do not all load automatically into model context.
 
