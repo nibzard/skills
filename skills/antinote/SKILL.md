@@ -1,6 +1,6 @@
 ---
 name: antinote
-description: Send notes, task lists, summaries, and snippets to Antinote, a local macOS scratchpad app, through antinote:// URL schemes, and format content to use Antinote's keyword features (lists, math, code, timers). Use whenever the user wants to add, append, overwrite, or push any text to Antinote, mentions Antinote or their scratchpad, or wants quick capture to a local temporary note. Trigger even when the user does not name Antinote but asks to jot something to their local note app. macOS only; requires Antinote installed.
+description: Send text to Antinote on macOS when the user requests a note in that app or has established Antinote as their local scratchpad.
 ---
 
 # Antinote
@@ -32,7 +32,7 @@ Append, overwrite, and pin act on the note that is currently open, so Antinote s
 
 ## Preferred: the helper script
 
-The bundled script handles percent-encoding (required for multiline content) and the macOS and install guards. Path, relative to a standard skill install:
+The bundled script handles percent-encoding (required for multiline content) and the macOS and install guards. The script is in `SKILL_DIR`:
 
 ```bash
 S=${SKILL_DIR}/scripts/antinote.sh
