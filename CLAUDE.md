@@ -18,11 +18,9 @@ skills/
 │   └── marketplace.json      # Marketplace catalog
 ├── skills/                   # Plugin directories
 │   ├── marimo/               # .claude-plugin/plugin.json + SKILL.md
-│   ├── claude-thread-publisher/
 │   ├── marp-slide-quality/
 │   ├── pentest-toolkit/
 │   ├── release-runbook/
-│   ├── skill-creator/
 │   ├── yt-transcript/
 │   └── brand-illustrator/
 └── docs/                     # Documentation
@@ -61,7 +59,13 @@ EOF
 
 ```
 
-Then write `skills/your-plugin-name/SKILL.md`. Follow `skills/skill-creator/SKILL.md` for the content.
+Then write `skills/your-plugin-name/SKILL.md`. Content rules:
+
+- Include only what a capable model does not know: commands, paths, limits, and known failures.
+- Keep the description to one or two short sentences: what the skill does and when to use it.
+- Give exact steps only where order matters. State what counts as done.
+- Refer to bundled files by their path in the skill's directory.
+- Run every command that the skill documents before you commit.
 
 ### 3. Update Marketplace Catalog
 

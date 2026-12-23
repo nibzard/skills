@@ -34,7 +34,6 @@ Not a marketplace—a toolkit. These are skills I've built and curated for my ow
 ### Productivity
 | Skill | What it does |
 |-------|--------------|
-| **[claude-thread-publisher](skills/claude-thread-publisher/)** | Publish Claude Code conversations as shareable HTML via GitHub Gists |
 | **[tmux](skills/tmux/)** | Test interactive CLI/TUI applications end-to-end using tmux sessions |
 | **[dataforseo](skills/dataforseo/)** | Query the DataForSEO API for search volume, rankings, backlinks, and site crawls, with cost checks |
 
@@ -42,7 +41,6 @@ Not a marketplace—a toolkit. These are skills I've built and curated for my ow
 | Skill | What it does |
 |-------|--------------|
 | **[release-runbook](skills/release-runbook/)** | Universal release workflow: detect project type, test, bump, tag, push |
-| **[skill-creator](skills/skill-creator/)** | Create new Agent Skills from templates or interactively |
 | **[pi-gondolin-experiments](skills/pi-gondolin-experiments/)** | Run controlled agent experiments with Pi on the host and Gondolin VM guests: trials, candidate comparisons, and hill climbing with saved evidence |
 
 ### Security
@@ -76,9 +74,6 @@ If you're looking for a public marketplace with community contributions, this is
 # YouTube transcripts
 /plugin install yt-transcript@skills
 
-# Publish conversations
-/plugin install claude-thread-publisher@skills
-
 # Run releases
 /plugin install release-runbook@skills
 ```
@@ -90,7 +85,6 @@ If you're looking for a public marketplace with community contributions, this is
   "enabledPlugins": [
     "marimo@skills",
     "yt-transcript@skills",
-    "claude-thread-publisher@skills",
     "tmux@skills",
     "release-runbook@skills"
   ]
@@ -135,10 +129,8 @@ skills/
 ├── skills/
 │   ├── marimo/                # Reactive notebooks
 │   ├── yt-transcript/         # YouTube transcripts
-│   ├── claude-thread-publisher/  # Share conversations
 │   ├── tmux/                  # TUI testing
 │   ├── release-runbook/       # Release automation
-│   ├── skill-creator/         # Skill scaffolding
 │   ├── pentest-toolkit/       # Security tools
 │   ├── brand-illustrator/     # Illustration generation
 ├── docs/                      # Additional docs

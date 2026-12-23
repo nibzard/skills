@@ -1,6 +1,6 @@
 # Skills modernization
 
-Research date: 2026-12-23. Scope: 10 of the 13 skills in this repository.
+Research date: 2026-12-23. Scope: the 13 skills in this repository. Ten were rewritten.
 
 ## Guidance
 
@@ -18,7 +18,12 @@ Research date: 2026-12-23. Scope: 10 of the 13 skills in this repository.
 - `marimo`: used an unsupported `title` option and cited issue numbers and benchmarks without sources.
 - `yt-transcript`: hid the reason for a failed fetch and supported only English transcripts.
 - `tmux`: the skill name did not match its directory.
-- `claude-thread-publisher`: does not work with the current session format. The locator finds no session, and the renderer reads each message as empty. Not changed; decide whether to retire it.
+- `claude-thread-publisher`: does not work with the current session format. The locator finds no session, and the renderer reads each message as empty. Removed.
+
+## Removed
+
+- `claude-thread-publisher`: broken, and it uploads whole transcripts, which can contain secrets.
+- `skill-creator`: Claude Code and Codex provide a skill with the same name. The content rules are now in `CLAUDE.md`.
 
 ## Not changed
 

@@ -54,41 +54,6 @@
       ]
     },
     {
-      "name": "claude-thread-publisher",
-      "source": "./skills/claude-thread-publisher",
-      "description": "Publish Claude Code conversation threads as static HTML pages hosted on GitHub Gists, with shareable gistpreview permalinks. Use when you want to share, export, or archive Claude Code conversations.",
-      "version": "1.0.1",
-      "author": {
-        "name": "Publishing Team",
-        "email": "wave@nibzard.com"
-      },
-      "homepage": "https://nibzard.com/skills/claude-thread-publisher",
-      "license": "MIT",
-      "keywords": [
-        "thread-publisher",
-        "gists",
-        "sharing",
-        "html",
-        "export",
-        "github",
-        "conversation"
-      ],
-      "category": "productivity",
-      "tags": [
-        "sharing",
-        "threads",
-        "gists",
-        "html",
-        "export",
-        "github",
-        "productivity"
-      ],
-      "strict": true,
-      "skills": [
-        "."
-      ]
-    },
-    {
       "name": "brand-illustrator",
       "source": "./skills/brand-illustrator",
       "description": "Generate Builder Methods line art illustrations with one accent color. Use for on-brand icons, blog headers, thumbnails, and course or social graphics.",
@@ -183,38 +148,6 @@
         "vulnerability",
         "assessment",
         "authorized-testing"
-      ],
-      "strict": true,
-      "skills": [
-        "."
-      ]
-    },
-    {
-      "name": "skill-creator",
-      "source": "./skills/skill-creator",
-      "description": "Write, review, or shorten an Agent Skill. Use when the user asks to create a skill or improve a SKILL.md file.",
-      "version": "1.1.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://nibzard.com/skills/skill-creator",
-      "license": "MIT",
-      "keywords": [
-        "skills",
-        "creator",
-        "generator",
-        "scaffold",
-        "templates",
-        "developer-tools"
-      ],
-      "category": "productivity",
-      "tags": [
-        "skills",
-        "productivity",
-        "developer-tools",
-        "templates",
-        "generator"
       ],
       "strict": true,
       "skills": [
