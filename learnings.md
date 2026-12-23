@@ -19,3 +19,11 @@
 
 - Run every documented command. The older skills described options, a repository, and files that did not exist.
 - Keep descriptions short and bodies limited to what a capable model does not know. Sources: [Skills modernization](notes/2026-12-23-skills-modernization.md).
+
+## 2026-12-23: repository cleanup
+
+- `+refs/notes/*:refs/notes/*` as a fetch setting deletes notes that are not pushed. `git-codebook` recommended it. Fetch into `refs/notes-remote/*` and merge with `union`.
+- `git notes merge -s cat_sort_uniq` sorts lines, which breaks structured notes.
+- Model names in scripts expire. `brand-illustrator` used a Gemini preview model that Google shut down on 2026-06-25.
+- A marketplace entry does not need a `plugin.json` in the skill. Without a version, Claude Code uses the commit.
+- Check that a skill is really used before you remove it. `innovation-lab` looked generic, but five recent sessions used it.

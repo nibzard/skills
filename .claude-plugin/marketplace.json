@@ -1,54 +1,17 @@
 {
   "name": "skills",
   "owner": {
-    "name": "Skills Kit Team",
-    "email": "wave@nibzard.com",
+    "name": "nibzard",
     "url": "https://github.com/nibzard/skills"
   },
   "metadata": {
-    "description": "An opinionated collection of Claude Code Agent Skills for development, data analysis, productivity, and security workflows",
-    "version": "1.0.1",
-    "homepage": "https://github.com/nibzard/skills",
-    "repository": "https://github.com/nibzard/skills",
-    "license": "MIT",
-    "keywords": [
-      "skills",
-      "marketplace",
-      "claude-code",
-      "automation",
-      "productivity"
-    ]
+    "description": "Agent skills that nibzard uses"
   },
   "plugins": [
     {
-      "name": "marimo",
-      "source": "./skills/marimo",
-      "description": "Create, edit, debug, or convert marimo reactive Python notebooks. Use when a task involves marimo or a Python file that contains `marimo.App`.",
-      "version": "1.1.0",
-      "author": {
-        "name": "Data Science Team",
-        "email": "wave@nibzard.com"
-      },
-      "homepage": "https://nibzard.com/skills/marimo",
-      "license": "MIT",
-      "keywords": [
-        "marimo",
-        "notebook",
-        "data-analysis",
-        "reactive",
-        "web-app",
-        "dashboard"
-      ],
-      "category": "data-analytics",
-      "tags": [
-        "marimo",
-        "notebook",
-        "reactive",
-        "python",
-        "data-science",
-        "interactive"
-      ],
-      "strict": true,
+      "name": "antinote",
+      "source": "./skills/antinote",
+      "description": "Send text to Antinote on macOS. Use when the user asks for a note in Antinote, or has established Antinote as their scratchpad.",
       "skills": [
         "."
       ]
@@ -57,33 +20,46 @@
       "name": "brand-illustrator",
       "source": "./skills/brand-illustrator",
       "description": "Generate Builder Methods line art illustrations with one accent color. Use for on-brand icons, blog headers, thumbnails, and course or social graphics.",
-      "version": "1.1.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://nibzard.com/skills/brand-illustrator",
-      "license": "MIT",
-      "keywords": [
-        "illustration",
-        "branding",
-        "graphics",
-        "design",
-        "builder-methods",
-        "visual-identity",
-        "hand-drawn"
-      ],
-      "category": "productivity",
-      "tags": [
-        "illustration",
-        "branding",
-        "design",
-        "graphics",
-        "visual-identity",
-        "builder-methods",
-        "productivity"
-      ],
-      "strict": true,
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "dataforseo",
+      "source": "./skills/dataforseo",
+      "description": "Call the DataForSEO API v3 directly with the account's own credentials through scripts/dfs.mjs. Use when the user asks for raw DataForSEO data, an endpoint the OpenSEO tools do not expose, or a DataForSEO balance or cost check. If OpenSEO skills are installed, prefer them for SEO audits, keyword research, and competitor analysis.",
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "git-codebook",
+      "source": "./skills/git-codebook",
+      "description": "Record why a commit was made in `git notes`, and read those notes back. Use after each commit you make, unless the user opts out, and when the user asks about ADRs, design rationale, commit context, or git notes.",
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "git-xray",
+      "source": "./skills/git-xray",
+      "description": "Map Git history to orient in an unfamiliar repository or for due diligence. Use for newly inherited, acquired, or external repositories, not for routine work in familiar projects.",
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "innovation-lab",
+      "source": "./skills/innovation-lab",
+      "description": "Find and pressure-test product or business opportunities with Jobs to Be Done, speculative scenarios, and a kill round. Use when the user wants product ideas, startup ideas, unmet needs, or a structured brainstorm.",
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "marimo",
+      "source": "./skills/marimo",
+      "description": "Create, edit, debug, or convert marimo reactive Python notebooks. Use when a task involves marimo or a Python file that contains `marimo.App`.",
       "skills": [
         "."
       ]
@@ -92,31 +68,6 @@
       "name": "marp-slide-quality",
       "source": "./skills/marp-slide-quality",
       "description": "Check and improve Marp slide decks with SlideGauge. Use when the user asks to review, score, or fix a Marp presentation.",
-      "version": "1.1.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://github.com/nibzard/marp-slide-quality",
-      "repository": "https://github.com/nibzard/marp-slide-quality",
-      "license": "MIT",
-      "keywords": [
-        "marp",
-        "presentations",
-        "slides",
-        "slide-quality",
-        "markdown",
-        "analysis"
-      ],
-      "category": "productivity",
-      "tags": [
-        "presentations",
-        "slides",
-        "markdown",
-        "quality",
-        "analysis"
-      ],
-      "strict": true,
       "skills": [
         "."
       ]
@@ -125,31 +76,14 @@
       "name": "pentest-toolkit",
       "source": "./skills/pentest-toolkit",
       "description": "Scan web applications for endpoints, open ports, SQL injection, and XSS. Use only for authorized security tests with a defined target.",
-      "version": "1.1.0",
-      "author": {
-        "name": "Security Testing Team",
-        "email": "wave@nibzard.com"
-      },
-      "homepage": "https://nibzard.com/skills/pentest-toolkit",
-      "license": "MIT",
-      "keywords": [
-        "pentest",
-        "security-testing",
-        "vulnerability-assessment",
-        "penetration-testing",
-        "ethical-hacking",
-        "security-audit"
-      ],
-      "category": "security",
-      "tags": [
-        "security",
-        "testing",
-        "pentest",
-        "vulnerability",
-        "assessment",
-        "authorized-testing"
-      ],
-      "strict": true,
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "pi-gondolin-experiments",
+      "source": "./skills/pi-gondolin-experiments",
+      "description": "Run controlled experiments or iterative improvement trials with unattended Pi and Gondolin guest tools. Use for fresh trials, agent handoffs, candidate comparisons, or hill climbing with saved evidence.",
       "skills": [
         "."
       ]
@@ -158,29 +92,6 @@
       "name": "release-runbook",
       "source": "./skills/release-runbook",
       "description": "Prepare or publish a software release, including version changes, tags, release notes, and Homebrew formulas. A request to bump a version or prepare a release does not authorize publication.",
-      "version": "1.1.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://nibzard.com/skills/release-runbook",
-      "license": "MIT",
-      "keywords": [
-        "release",
-        "versioning",
-        "tagging",
-        "changelog",
-        "publishing"
-      ],
-      "category": "devops",
-      "tags": [
-        "release",
-        "automation",
-        "versioning",
-        "publishing",
-        "devops"
-      ],
-      "strict": true,
       "skills": [
         "."
       ]
@@ -189,33 +100,22 @@
       "name": "tmux",
       "source": "./skills/tmux",
       "description": "Run and test interactive terminal programs through tmux. Use when a program needs a real terminal, key presses, or a screen capture.",
-      "version": "1.1.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://nibzard.com/skills/tmux",
-      "license": "MIT",
-      "keywords": [
-        "tmux",
-        "testing",
-        "cli",
-        "tui",
-        "interactive",
-        "terminal",
-        "automation"
-      ],
-      "category": "productivity",
-      "tags": [
-        "tmux",
-        "testing",
-        "cli",
-        "tui",
-        "interactive",
-        "terminal",
-        "automation"
-      ],
-      "strict": true,
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "use-codex",
+      "source": "./skills/use-codex",
+      "description": "Delegate a task to the OpenAI Codex CLI, or get its independent opinion. Use when the user asks for Codex, a Codex review, or a comparison of Codex and Claude.",
+      "skills": [
+        "."
+      ]
+    },
+    {
+      "name": "use-zai",
+      "source": "./skills/use-zai",
+      "description": "Delegate a task to a Z.ai GLM model through the `claude-zai` command, or get its independent opinion. Use when the user asks for Z.ai or GLM, or a comparison of GLM and Claude.",
       "skills": [
         "."
       ]
@@ -224,98 +124,6 @@
       "name": "yt-transcript",
       "source": "./skills/yt-transcript",
       "description": "Fetch the transcript of a YouTube video. Use when a task needs what is said in a video, such as a summary, quotes, or captions.",
-      "version": "1.1.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://nibzard.com/skills/yt-transcript",
-      "license": "MIT",
-      "keywords": [
-        "youtube",
-        "transcript",
-        "video",
-        "captions",
-        "subtitles",
-        "content-analysis",
-        "summarization"
-      ],
-      "category": "productivity",
-      "tags": [
-        "youtube",
-        "transcript",
-        "video",
-        "captions",
-        "content",
-        "analysis",
-        "productivity"
-      ],
-      "strict": true,
-      "skills": [
-        "."
-      ]
-    },
-    {
-      "name": "antinote",
-      "source": "./skills/antinote",
-      "description": "Send text to Antinote on macOS. Use when the user asks for a note in Antinote, or has established Antinote as their scratchpad.",
-      "version": "1.1.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://nibzard.com/skills/antinote",
-      "license": "MIT",
-      "keywords": [
-        "antinote",
-        "notes",
-        "scratchpad",
-        "url-scheme",
-        "macos",
-        "quick-capture",
-        "automation"
-      ],
-      "category": "productivity",
-      "tags": [
-        "antinote",
-        "notes",
-        "scratchpad",
-        "macos",
-        "url-scheme",
-        "productivity",
-        "quick-capture"
-      ],
-      "strict": true,
-      "skills": [
-        "."
-      ]
-    },
-    {
-      "name": "dataforseo",
-      "source": "./skills/dataforseo",
-      "description": "Call the DataForSEO API v3 directly with your own credentials. Use for raw DataForSEO data (search volume, rankings, backlinks, on-page crawls) or a balance and cost check.",
-      "version": "1.0.0",
-      "author": {
-        "name": "nibzard",
-        "email": "nibzard@github.com"
-      },
-      "homepage": "https://nibzard.com/skills/dataforseo",
-      "license": "MIT",
-      "keywords": [
-        "dataforseo",
-        "seo",
-        "keywords",
-        "serp",
-        "backlinks"
-      ],
-      "category": "productivity",
-      "tags": [
-        "seo",
-        "dataforseo",
-        "keyword-research",
-        "serp"
-      ],
-      "strict": true,
       "skills": [
         "."
       ]
