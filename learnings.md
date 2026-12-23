@@ -27,3 +27,4 @@
 - Model names in scripts expire. `brand-illustrator` used a Gemini preview model that Google shut down on 2026-06-25.
 - A marketplace entry does not need a `plugin.json` in the skill. Without a version, Claude Code uses the commit.
 - Check that a skill is really used before you remove it. `innovation-lab` looked generic, but five recent sessions used it.
+- Codex CLI 0.179.0 gives the model skill names and paths, without descriptions. `codex debug prompt-input` shows this with an empty configuration too. A skill that must run without a request, such as `git-codebook`, needs a rule in the global instructions for Codex.

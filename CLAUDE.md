@@ -14,6 +14,7 @@ Machines link to a clone of this repository, so a change on `main` reaches every
 
 - Include only what a capable model does not know: commands, paths, limits, and known failures.
 - Write the description as one line: what the skill does and when to use it. Agents see it in every session, so keep it short. Do not list trigger phrases.
+- Choose a name that says what the skill does. Codex can list skills by name only.
 - State the goal and what counts as done. Give exact steps only where order matters.
 - Avoid MUST and CRITICAL. Give the reason for a rule instead.
 - Move detail that only some tasks need into a reference file, and say when to read it.
