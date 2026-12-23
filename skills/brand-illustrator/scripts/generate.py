@@ -154,7 +154,7 @@ def generate_with_gemini(params: Params, final_prompt: str) -> bytes:
     """
     Calls Gemini image generation via google-genai.
 
-    Uses gemini-3-pro-image-preview with streaming for image generation.
+    Uses gemini-3-pro-image with streaming for image generation.
     """
     api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or os.getenv("GENAI_API_KEY")
     if not api_key:
@@ -164,8 +164,8 @@ def generate_with_gemini(params: Params, final_prompt: str) -> bytes:
 
     client = genai.Client(api_key=api_key)
 
-    # Use gemini-3-pro-image-preview model (nanobanana pro)
-    model = os.getenv("GEMINI_IMAGE_MODEL", "gemini-3-pro-image-preview")
+    # Use gemini-3-pro-image model (nanobanana pro)
+    model = os.getenv("GEMINI_IMAGE_MODEL", "gemini-3-pro-image")
 
     # Build content parts
     parts: list[types.Part] = [types.Part.from_text(text=final_prompt)]
@@ -208,7 +208,7 @@ def generate_with_gemini(params: Params, final_prompt: str) -> bytes:
             break
 
     if not data:
-        raise RuntimeError("No image data returned from gemini-3-pro-image-preview.")
+        raise RuntimeError(f"No image data returned from {model}.")
 
     # Data may be base64 string or bytes
     if isinstance(data, str):

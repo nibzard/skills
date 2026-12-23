@@ -1,6 +1,6 @@
 ---
 name: dataforseo
-description: Call the DataForSEO API v3 directly with the account's own credentials through scripts/dfs.mjs. Use when the user asks for raw DataForSEO data, an endpoint the OpenSEO tools do not expose, or a DataForSEO balance or cost check. For SEO audits, keyword research, and competitor analysis, use the OpenSEO skills instead.
+description: Call the DataForSEO API v3 directly with the account's own credentials through scripts/dfs.mjs. Use when the user asks for raw DataForSEO data, an endpoint the OpenSEO tools do not expose, or a DataForSEO balance or cost check. If OpenSEO skills are installed, prefer them for SEO audits, keyword research, and competitor analysis.
 ---
 
 # DataForSEO
