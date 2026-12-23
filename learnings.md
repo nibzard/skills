@@ -14,3 +14,8 @@
 - This repository is the source for shared skills. Each machine links to a clone; do not keep separate copies.
 - The link chain is `~/.claude/skills/<name>` to `~/.agents/skills/<name>` to `<clone>/skills/<name>`. Codex reads `~/.agents/skills` directly.
 - `skills-setup` in the dotfiles repository clones this repository and creates the links.
+
+## 2026-12-23: skill content
+
+- Run every documented command. The older skills described options, a repository, and files that did not exist.
+- Keep descriptions short and bodies limited to what a capable model does not know. Sources: [Skills modernization](notes/2026-12-23-skills-modernization.md).

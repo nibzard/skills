@@ -1,7 +1,7 @@
 {
   "name": "brand-illustrator",
-  "version": "1.0.2",
-  "description": "Generate Builder Methods hand-drawn line art illustrations (icons, scenes, periphery) with a single accent color (Coral/Teal/Indigo/Amber). Use for blog headers, thumbnails, course graphics, social posts, and on-brand UI/tech metaphors.",
+  "version": "1.1.0",
+  "description": "Generate Builder Methods line art illustrations with one accent color. Use for on-brand icons, blog headers, thumbnails, and course or social graphics.",
   "homepage": "https://nibzard.com/skills/brand-illustrator",
   "license": "MIT",
   "author": {

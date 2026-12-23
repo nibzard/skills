@@ -1,7 +1,7 @@
 {
   "name": "marimo",
-  "version": "1.0.1",
-  "description": "Create, edit, and deploy reactive Python notebooks with marimo. Use when working with data analysis, interactive visualizations, web app development, or when you need reproducible computational notebooks.",
+  "version": "1.1.0",
+  "description": "Create, edit, debug, or convert marimo reactive Python notebooks. Use when a task involves marimo or a Python file that contains `marimo.App`.",
   "homepage": "https://nibzard.com/skills/marimo",
   "license": "MIT",
   "author": {

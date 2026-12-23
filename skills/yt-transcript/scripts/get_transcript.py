@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.9"
+# dependencies = ["youtube-transcript-api>=1.0"]
+# ///
 """
-YouTube Transcript Fetcher for Claude Skills
-
-Fetches transcripts from YouTube videos and outputs to stdout or file.
-Designed for use with Claude Code Agent Skills.
+Fetch YouTube transcripts and write them to stdout or a file.
 
 Usage:
-  python get_transcript.py <url>                           # Output to stdout
-  python get_transcript.py <url> --output transcript.txt   # Save to file
-  python get_transcript.py <url1> <url2>                   # Multiple URLs
-
-Requires: pip install youtube-transcript-api
+  uv run get_transcript.py <url>                           # Output to stdout
+  uv run get_transcript.py <url> --output transcript.txt   # Save to file
+  uv run get_transcript.py <url1> <url2>                   # Multiple URLs
 """
 
 import argparse
 import re
 import sys
-from youtube_transcript_api import YouTubeTranscriptApi
+from youtube_transcript_api import NoTranscriptFound, YouTubeTranscriptApi
 
 
 def extract_video_id(url):
@@ -24,7 +23,7 @@ def extract_video_id(url):
     url = url.strip()
 
     patterns = [
-        r'(?:youtube\.com/watch\?v=|youtu\.be/|youtube\.com/embed/)([a-zA-Z0-9_-]{11})',
+        r'(?:youtube\.com/watch\?v=|youtu\.be/|youtube\.com/(?:embed|shorts|live)/)([a-zA-Z0-9_-]{11})',
         r'youtube\.com/watch\?.*v=([a-zA-Z0-9_-]{11})',
     ]
 
@@ -40,18 +39,17 @@ def extract_video_id(url):
     return None
 
 
-def get_transcript(video_id, include_timestamps=True):
-    """Get transcript for a single video. Returns (snippets, metadata) or None."""
+def get_transcript(video_id):
+    """Fetch one transcript: English if available, else the first language listed."""
+    api = YouTubeTranscriptApi()
     try:
-        api = YouTubeTranscriptApi()
         fetched = api.fetch(video_id)
-        metadata = {
-            "language": fetched.language,
-            "language_code": fetched.language_code,
-        }
-        return fetched.snippets, metadata
-    except Exception as e:
-        return None, None
+    except NoTranscriptFound:
+        fetched = next(iter(api.list(video_id))).fetch()
+    return fetched.snippets, {
+        "language": fetched.language,
+        "language_code": fetched.language_code,
+    }
 
 
 def format_transcript(snippets, include_timestamps=True):
@@ -67,7 +65,7 @@ def format_transcript(snippets, include_timestamps=True):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Fetch YouTube transcripts for Claude Skills"
+        description="Fetch YouTube transcripts"
     )
     parser.add_argument("urls", nargs="+", help="YouTube video URL(s)")
     parser.add_argument(
@@ -89,10 +87,11 @@ def main():
             print(f"Error: Invalid YouTube URL: {url}", file=sys.stderr)
             continue
 
-        snippets, metadata = get_transcript(video_id)
-
-        if snippets is None:
-            print(f"Error: Could not fetch transcript for: {url}", file=sys.stderr)
+        try:
+            snippets, metadata = get_transcript(video_id)
+        except Exception as error:
+            reason = " ".join(str(error).split())[:400]
+            print(f"Error: {url}: {type(error).__name__}: {reason}", file=sys.stderr)
             continue
 
         formatted = format_transcript(snippets, not args.no_timestamps)

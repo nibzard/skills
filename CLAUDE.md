@@ -17,7 +17,7 @@ skills/
 ├── .claude-plugin/
 │   └── marketplace.json      # Marketplace catalog
 ├── skills/                   # Plugin directories
-│   ├── marimo/               # .claude-plugin/plugin.json + skills/
+│   ├── marimo/               # .claude-plugin/plugin.json + SKILL.md
 │   ├── claude-thread-publisher/
 │   ├── marp-slide-quality/
 │   ├── pentest-toolkit/
@@ -37,7 +37,7 @@ Skills are **model-invoked**, and can also be invoked directly via the plugin na
 
 **Skill Discovery**: Claude matches user requests against Skill `description` frontmatter. Be specific about when to use the skill.
 
-**Progressive Disclosure**: `SKILL.md` is always loaded; supporting files (`reference.md`, `examples.md`, scripts) load only when referenced.
+**Progressive disclosure**: agents always see each `name` and `description`. The `SKILL.md` body loads when the skill is used. Supporting files load only when the agent reads them.
 
 ## Adding New Plugins / Skills
 
@@ -59,27 +59,9 @@ cat > skills/your-plugin-name/.claude-plugin/plugin.json <<'EOF'
 }
 EOF
 
-mkdir -p skills/your-plugin-name/skills/your-skill-name
 ```
 
-```yaml
----
-name: your-skill-name
-description: Clear description of what this skill does and when to use it. Include specific triggers and keywords.
-allowed-tools: Read, Write, Edit  # Optional: restrict tool access
----
-
-# Your Skill Title
-
-## Instructions
-[Step-by-step guidance for Claude]
-
-## Examples
-[Concrete usage scenarios]
-
-## Requirements
-[Dependencies and prerequisites]
-```
+Then write `skills/your-plugin-name/SKILL.md`. Follow `skills/skill-creator/SKILL.md` for the content.
 
 ### 3. Update Marketplace Catalog
 
@@ -99,7 +81,7 @@ Add your plugin to `.claude-plugin/marketplace.json` so it appears in the market
 
 - **name** (required): kebab-case identifier, max 64 chars
 - **description** (required): What the skill does + when to use it, max 1024 chars
-- **allowed-tools** (optional): Comma-separated tool list for permission control
+- **allowed-tools** (optional): tools that run without a permission prompt while the skill is active. It does not block other tools.
 
 **Critical**: The `description` is Claude's primary signal for when to invoke the skill. Include both capabilities and triggers.
 
@@ -129,15 +111,15 @@ python ${CLAUDE_PLUGIN_ROOT}/skills/your-skill-name/scripts/helper.py input.xlsx
 
 ## Tool Permissions
 
-Skills can restrict tool access via `allowed-tools` frontmatter:
+`allowed-tools` pre-approves tools. It does not restrict access to other tools:
 
 ```yaml
 ---
-allowed-tools: Read, Grep, Glob  # Read-only access
+allowed-tools: Read, Grep, Glob  # No prompt for these tools
 ---
 ```
 
-Benefits: Security, focus, reduced permission prompts.
+Use permission settings, not this field, to block a tool.
 
 ## Distribution
 

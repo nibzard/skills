@@ -1,7 +1,7 @@
 {
   "name": "tmux",
-  "version": "1.0.0",
-  "description": "Use tmux to run and test interactive CLI/TUI applications end-to-end. Includes utilities to start sessions, send keys, capture output, and cleanly stop processes.",
+  "version": "1.1.0",
+  "description": "Run and test interactive terminal programs through tmux. Use when a program needs a real terminal, key presses, or a screen capture.",
   "homepage": "https://nibzard.com/skills/tmux",
   "license": "MIT",
   "author": {

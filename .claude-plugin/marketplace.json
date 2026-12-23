@@ -23,8 +23,8 @@
     {
       "name": "marimo",
       "source": "./skills/marimo",
-      "description": "Create, edit, and deploy reactive Python notebooks with marimo. Use when working with data analysis, interactive visualizations, web app development, or when you need reproducible computational notebooks.",
-      "version": "1.0.1",
+      "description": "Create, edit, debug, or convert marimo reactive Python notebooks. Use when a task involves marimo or a Python file that contains `marimo.App`.",
+      "version": "1.1.0",
       "author": {
         "name": "Data Science Team",
         "email": "wave@nibzard.com"
@@ -91,8 +91,8 @@
     {
       "name": "brand-illustrator",
       "source": "./skills/brand-illustrator",
-      "description": "Generate Builder Methods hand-drawn line art illustrations (icons, scenes, periphery) with a single accent color (Coral/Teal/Indigo/Amber). Use for blog headers, thumbnails, course graphics, social posts, and on-brand UI/tech metaphors.",
-      "version": "1.0.2",
+      "description": "Generate Builder Methods line art illustrations with one accent color. Use for on-brand icons, blog headers, thumbnails, and course or social graphics.",
+      "version": "1.1.0",
       "author": {
         "name": "nibzard",
         "email": "nibzard@github.com"
@@ -126,8 +126,8 @@
     {
       "name": "marp-slide-quality",
       "source": "./skills/marp-slide-quality",
-      "description": "Analyze and improve Marp markdown presentations using SlideGauge. Use when working with Marp presentations, slide decks, or when user asks to check, analyze, improve, or validate slide quality.",
-      "version": "1.0.1",
+      "description": "Check and improve Marp slide decks with SlideGauge. Use when the user asks to review, score, or fix a Marp presentation.",
+      "version": "1.1.0",
       "author": {
         "name": "nibzard",
         "email": "nibzard@github.com"
@@ -159,8 +159,8 @@
     {
       "name": "pentest-toolkit",
       "source": "./skills/pentest-toolkit",
-      "description": "AI-Powered Security Testing Toolkit - Comprehensive penetration testing tools for authorized security assessments. Use when conducting professional security testing, vulnerability assessments, or penetration testing on systems you own or have explicit authorization to test.",
-      "version": "1.0.1",
+      "description": "Scan web applications for endpoints, open ports, SQL injection, and XSS. Use only for authorized security tests with a defined target.",
+      "version": "1.1.0",
       "author": {
         "name": "Security Testing Team",
         "email": "wave@nibzard.com"
@@ -192,8 +192,8 @@
     {
       "name": "skill-creator",
       "source": "./skills/skill-creator",
-      "description": "Create new Agent Skills interactively or from templates. Use when building custom skills, scaffolding new capabilities, or when user mentions creating skills, writing skills, skill templates, or skill development.",
-      "version": "1.0.0",
+      "description": "Write, review, or shorten an Agent Skill. Use when the user asks to create a skill or improve a SKILL.md file.",
+      "version": "1.1.0",
       "author": {
         "name": "nibzard",
         "email": "nibzard@github.com"
@@ -224,8 +224,8 @@
     {
       "name": "release-runbook",
       "source": "./skills/release-runbook",
-      "description": "Universal release workflow: detect project type, init versioning, run tests, bump version, tag, push, and create GitHub release. Use when cutting releases or publishing new versions.",
-      "version": "1.0.0",
+      "description": "Prepare or publish a software release, including version changes, tags, release notes, and Homebrew formulas. A request to bump a version or prepare a release does not authorize publication.",
+      "version": "1.1.0",
       "author": {
         "name": "nibzard",
         "email": "nibzard@github.com"
@@ -255,8 +255,8 @@
     {
       "name": "tmux",
       "source": "./skills/tmux",
-      "description": "Use tmux to run and test interactive CLI/TUI applications end-to-end. Includes utilities to start sessions, send keys, capture output, and cleanly stop processes. Use when testing interactive CLI tools, TUI applications, or commands requiring a real TTY.",
-      "version": "1.0.0",
+      "description": "Run and test interactive terminal programs through tmux. Use when a program needs a real terminal, key presses, or a screen capture.",
+      "version": "1.1.0",
       "author": {
         "name": "nibzard",
         "email": "nibzard@github.com"
@@ -290,8 +290,8 @@
     {
       "name": "yt-transcript",
       "source": "./skills/yt-transcript",
-      "description": "Fetch transcripts from YouTube videos. Use when user asks to get, download, extract, or retrieve YouTube video transcripts, captions, or subtitles. Also activates for video content analysis, summarizing YouTube videos, or processing video content.",
-      "version": "1.0.0",
+      "description": "Fetch the transcript of a YouTube video. Use when a task needs what is said in a video, such as a summary, quotes, or captions.",
+      "version": "1.1.0",
       "author": {
         "name": "nibzard",
         "email": "nibzard@github.com"
@@ -325,8 +325,8 @@
     {
       "name": "antinote",
       "source": "./skills/antinote",
-      "description": "Send notes, task lists, summaries, and snippets to Antinote (a local macOS scratchpad) via URL schemes, and format content to use Antinote's keyword features. Use when the user wants to add, append, overwrite, or push text to Antinote, mentions Antinote or their scratchpad, or wants quick capture to a local temporary note.",
-      "version": "1.0.0",
+      "description": "Send text to Antinote on macOS. Use when the user asks for a note in Antinote, or has established Antinote as their scratchpad.",
+      "version": "1.1.0",
       "author": {
         "name": "nibzard",
         "email": "nibzard@github.com"
