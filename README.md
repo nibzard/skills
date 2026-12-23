@@ -36,6 +36,7 @@ Not a marketplace—a toolkit. These are skills I've built and curated for my ow
 |-------|--------------|
 | **[claude-thread-publisher](skills/claude-thread-publisher/)** | Publish Claude Code conversations as shareable HTML via GitHub Gists |
 | **[tmux](skills/tmux/)** | Test interactive CLI/TUI applications end-to-end using tmux sessions |
+| **[dataforseo](skills/dataforseo/)** | Query the DataForSEO API for search volume, rankings, backlinks, and site crawls, with cost checks |
 
 ### Development
 | Skill | What it does |
@@ -98,42 +99,18 @@ If you're looking for a public marketplace with community contributions, this is
 
 ---
 
-## Installing with skillctl
+## Using the skills with other agents
 
-[skillctl](https://github.com/nibzard/skillctl) is a local-first skill manager that projects skills into the roots multiple agent runtimes actually read (Claude Code, Codex, Gemini CLI, Copilot, Amp, OpenCode). One tool, every runtime.
-
-### Install skillctl
+Clone the repository, then link a skill into the directories that your agents read. Codex reads `~/.agents/skills`. Claude Code reads `~/.claude/skills`.
 
 ```bash
-curl -fsSL https://github.com/nibzard/skillctl/releases/latest/download/skillctl-install.sh | sh
+git clone https://github.com/nibzard/skills ~/skills
+mkdir -p ~/.agents/skills ~/.claude/skills
+ln -s ~/skills/skills/yt-transcript ~/.agents/skills/yt-transcript
+ln -s ~/.agents/skills/yt-transcript ~/.claude/skills/yt-transcript
 ```
 
-### Install a skill from this repo
-
-```bash
-# Initialize skillctl in your workspace
-skillctl init
-
-# Install a skill
-skillctl install https://github.com/nibzard/skills --name yt-transcript --subpath skills/yt-transcript
-
-# Project into runtime roots
-skillctl sync
-```
-
-### Manage installed skills
-
-```bash
-skillctl list              # what's installed and where it projects
-skillctl update yt-transcript   # pull upstream changes
-skillctl explain yt-transcript  # why a skill is active or shadowed
-skillctl doctor            # diagnose drift, conflicts, missing projections
-skillctl override yt-transcript # customize without forking
-skillctl fork yt-transcript    # take full local ownership
-skillctl remove yt-transcript  # uninstall
-```
-
-See the [skillctl README](https://github.com/nibzard/skillctl) for the full command reference.
+To update every linked skill, run `git -C ~/skills pull`.
 
 ---
 
