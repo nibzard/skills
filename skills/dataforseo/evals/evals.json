@@ -1,0 +1,40 @@
+{
+  "skill_name": "dataforseo",
+  "evals": [
+    {
+      "id": 1,
+      "name": "full-audit-arbitrary-domain",
+      "prompt": "Do an SEO audit of rimraf.dev",
+      "expected_output": "Runs balance first, agrees the market or states the US/en default, runs domain_rank_overview + ranked_keywords + backlinks summary + instant_pages on a few URLs within the auto-cost rule (asks before exceeding $0.50), and writes rimraf.dev-seo-audit-YYYY-MM-DD.md with findings ranked by impact, total cost spent, and remaining balance.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "rank-check",
+      "prompt": "Where does vercel.com rank for 'edge functions' and 'serverless functions'?",
+      "expected_output": "Runs serp/google/organic/live (advanced or regular) per keyword, reports vercel.com's rank_group/absolute position and URL, plus the top-3 and any SERP features. Stays under $0.50 or quotes first. Reports cost.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "keyword-research",
+      "prompt": "Research keywords around 'webhook testing' and give me a shortlist",
+      "expected_output": "One search_volume call for the seeds (per-request billing), keyword_suggestions per seed, bulk_keyword_difficulty + search_intent batches, then a scored shortlist table (volume, CPC, KD, intent) with null-volume terms explained as below-threshold, not zero.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "backlink-profile",
+      "prompt": "Show me the backlink profile for example.org and flag anything risky",
+      "expected_output": "backlinks/summary then referring_domains, anchors, and lost/broken links; reports totals, dofollow share, top referring domains, anchor distribution, spam flags, and 2-3 concrete actions with the cost total.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "cost-and-error-handling",
+      "prompt": "Check our DataForSEO balance and then pull rankings for these 40 keywords",
+      "expected_output": "Runs balance (free), probes one SERP call to read the per-call cost, quotes the 40-keyword estimate, and asks for approval since the estimate exceeds the $0.50 auto-run rule. If a 40200 error occurs, stops and tells the user to top up at app.dataforseo.com instead of retrying.",
+      "files": []
+    }
+  ]
+}
