@@ -105,6 +105,14 @@
       ]
     },
     {
+      "name": "shortener",
+      "source": "./skills/shortener",
+      "description": "Turn a long, opaque, or noisy URL into a short link with the `short` command. Use before you show the user a Tailscale preview or Funnel link, a link with a token or a long query string, or a deep dashboard or log link. Leave readable repository and documentation URLs as they are.",
+      "skills": [
+        "."
+      ]
+    },
+    {
       "name": "tmux",
       "source": "./skills/tmux",
       "description": "Run and test interactive terminal programs through tmux. Use when a program needs a real terminal, key presses, or a screen capture.",
