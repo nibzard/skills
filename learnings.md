@@ -29,6 +29,12 @@
 - Check that a skill is really used before you remove it. `innovation-lab` looked generic, but five recent sessions used it.
 - Codex CLI 0.179.0 gives the model skill names and paths, without descriptions. `codex debug prompt-input` shows this with an empty configuration too. A skill that must run without a request, such as `git-codebook`, needs a rule in the global instructions for Codex.
 
+## 2026-12-23: Search Console
+
+- `search-console` uses the official API with OAuth. Search Console rejects new service accounts with "email not found", which is a fault at Google. Google's MCP endpoint is live but undocumented.
+- Data from Google's AI features needs `"scope": "generativeAi"` in the query. It is part of the overall numbers, so do not add the two.
+- Sources and open questions: [Search Console access](notes/2026-12-23-search-console.md).
+
 ## 2026-12-24: git notes and mirrors
 
 - A push mirror can drop `refs/notes/*`. Eight mirrored repositories had the same `main` on both hosts, but no notes on the mirror. A mirror is not a backup of notes.

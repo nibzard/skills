@@ -97,6 +97,14 @@
       ]
     },
     {
+      "name": "search-console",
+      "source": "./skills/search-console",
+      "description": "Read Google Search Console data for sites that the user owns, through scripts/gsc.mjs. Use for real clicks, impressions, CTR, and average position, traffic drops, performance in Google's AI features, URL index status, and sitemap errors. For other sites, search volume, or backlinks, use dataforseo.",
+      "skills": [
+        "."
+      ]
+    },
+    {
       "name": "tmux",
       "source": "./skills/tmux",
       "description": "Run and test interactive terminal programs through tmux. Use when a program needs a real terminal, key presses, or a screen capture.",

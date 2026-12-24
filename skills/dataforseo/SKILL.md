@@ -9,6 +9,8 @@ A general-purpose toolkit for SEO data work on **any website** through the [Data
 
 Site-specific recurring programs (fixed keyword sets, month-over-month deltas) belong in their own project skill. This one is for ad-hoc work on any domain.
 
+For a site that the user owns, get clicks, impressions, average position, and index status from the `search-console` skill first. That data is free and comes from Google. Use DataForSEO for volume, difficulty, backlinks, and competitors.
+
 ## Always start here
 
 1. **Check the balance** (free):

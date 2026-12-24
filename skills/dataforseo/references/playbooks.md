@@ -4,7 +4,7 @@ Worked recipes. `DFS` is `node ~/.claude/skills/dataforseo/scripts/dfs.mjs`. Eve
 
 ## 1. Full SEO audit of a domain
 
-When the user says "audit site X" without a narrower ask. Combines playbooks 2-4 in a light pass plus an on-page check.
+When the user says "audit site X" without a narrower ask. Combines playbooks 2-4 in a light pass plus an on-page check. If the user owns the site, use the `search-console` skill for current queries, pages, and index status.
 
 1. `balance` -> agree market (default US/en) -> probe-calibrate SERP cost.
 2. Footprint: `dataforseo_labs/google/domain_rank_overview/live` with `{"target":"example.com"}`.
@@ -17,7 +17,7 @@ Tier: ~$0.15-0.40 observed (dominated by the $0.09 search_volume request and any
 
 ## 2. Keyword research
 
-1. Collect seeds from the user (or the site's pages).
+1. Collect seeds from the user (or the site's pages). For a site that the user owns, also take queries from the `search-console` skill.
 2. Volumes: `keywords_data/google_ads/search_volume/live` with all seeds in one call (up to 1000; per-request billing). Note `null` = below threshold, not zero.
 3. Expand: `dataforseo_labs/google/keyword_suggestions/live` per seed (`{"keyword":"seed","limit":100}`), dedupe across seeds.
 4. Score: `dataforseo_labs/google/bulk_keyword_difficulty/live` + `search_intent/live` for the merged list (batch them).
@@ -61,6 +61,8 @@ There is no keyword-overlap endpoint in Labs. Diff locally:
 Tier: `ranked_keywords` is the cost driver; unprobed, probe one call and price by `limit` before scaling to 3 domains.
 
 ## 6. AI visibility
+
+These endpoints show mentions and citations. For a site that the user owns, the `search-console` skill gives clicks and impressions from Google's AI features.
 
 1. Baseline: `ai_optimization/llm_mentions/target_metrics/live` for the target domain and 2-3 competitors (separate calls, same market).
 2. Landscape: `ai_optimization/llm_mentions/top_mentioned_domains/live` for the head keyword (who gets cited).

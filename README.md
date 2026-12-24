@@ -15,6 +15,7 @@ Agent skills that I use with Claude Code and Codex.
 | [pentest-toolkit](skills/pentest-toolkit/) | Run authorized security tests on web applications |
 | [pi-gondolin-experiments](skills/pi-gondolin-experiments/) | Run controlled agent experiments with Pi and Gondolin |
 | [release-runbook](skills/release-runbook/) | Prepare or publish a software release |
+| [search-console](skills/search-console/) | Read Google Search Console data for sites that you own |
 | [tmux](skills/tmux/) | Drive interactive terminal programs |
 | [use-codex](skills/use-codex/) | Delegate a task to the Codex CLI |
 | [use-zai](skills/use-zai/) | Delegate a task to Z.ai GLM models (needs a personal wrapper) |
