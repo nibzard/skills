@@ -35,7 +35,7 @@ EOF
 ```
 
 - `add` fails if the commit already has a note in that namespace. Use `append` to extend it. Use `add -f` only to replace a note that you wrote.
-- Notes are pushed to the remote and can become public with the repository. Keep out secrets, private data, and transcript text.
+- Notes are pushed to the remote and can become public if the host or a mirror exposes them. Keep out secrets, private data, and transcript text.
 
 ## Read notes
 
@@ -56,6 +56,8 @@ A normal `git push` does not send notes. When the user asks you to push commits,
 ```bash
 git push origin 'refs/notes/*'
 ```
+
+Push notes to the primary host. A read-only mirror may not carry them, so do not expect them there, and do not push them to the mirror yourself.
 
 To get notes from the remote, fetch them into a separate place and merge:
 

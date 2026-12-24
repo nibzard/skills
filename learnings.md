@@ -28,3 +28,7 @@
 - A marketplace entry does not need a `plugin.json` in the skill. Without a version, Claude Code uses the commit.
 - Check that a skill is really used before you remove it. `innovation-lab` looked generic, but five recent sessions used it.
 - Codex CLI 0.179.0 gives the model skill names and paths, without descriptions. `codex debug prompt-input` shows this with an empty configuration too. A skill that must run without a request, such as `git-codebook`, needs a rule in the global instructions for Codex.
+
+## 2026-12-24: git notes and mirrors
+
+- A push mirror can drop `refs/notes/*`. Eight mirrored repositories had the same `main` on both hosts, but no notes on the mirror. A mirror is not a backup of notes.
